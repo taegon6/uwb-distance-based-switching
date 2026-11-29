@@ -1,0 +1,4 @@
+camera_registration,vehicle_experiments,median_conversion_error_at_final_stopping_position_cm
+straight path,20,1.5523061122375523
+curved path and first experiment along the sharply curved path,16,1.5197039276885334
+last two experiments along the sharply curved path,2,2.645784046364809

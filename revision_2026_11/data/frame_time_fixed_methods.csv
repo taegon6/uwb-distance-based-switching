@@ -1,0 +1,28 @@
+experiment,path,method,round,ranging_mode,frames,frame_time_ms,additional_time_ms
+1,straight,fixed high-accuracy DS-TWR method,1,high-accuracy DS-TWR,826,38.161,3.721
+2,straight,fixed DS-TWR method,1,DS-TWR,1087,19.937,3.737
+3,straight,fixed SS-TWR method,1,SS-TWR,2955,8.585,3.825
+5,straight,fixed SS-TWR method,2,SS-TWR,3161,8.589,3.829
+6,straight,fixed high-accuracy DS-TWR method,2,high-accuracy DS-TWR,668,38.16,3.72
+7,straight,fixed DS-TWR method,2,DS-TWR,1165,19.939,3.739
+9,straight,fixed DS-TWR method,3,DS-TWR,1194,19.933,3.733
+11,straight,fixed SS-TWR method,3,SS-TWR,2762,8.597,3.837
+12,straight,fixed high-accuracy DS-TWR method,3,high-accuracy DS-TWR,600,38.162,3.722
+13,straight,fixed DS-TWR method,4,DS-TWR,1371,19.924,3.724
+15,straight,fixed SS-TWR method,4,SS-TWR,2841,8.592,3.832
+16,straight,fixed high-accuracy DS-TWR method,4,high-accuracy DS-TWR,691,38.159,3.719
+17,straight,fixed SS-TWR method,5,SS-TWR,3178,8.593,3.833
+18,straight,fixed high-accuracy DS-TWR method,5,high-accuracy DS-TWR,798,38.174,3.734
+19,straight,fixed DS-TWR method,5,DS-TWR,1341,19.941,3.741
+21,curved,fixed SS-TWR method,1,SS-TWR,3697,8.593,3.833
+23,curved,fixed DS-TWR method,1,DS-TWR,1477,19.924,3.724
+24,curved,fixed DS-TWR method,2,DS-TWR,1736,19.915,3.715
+25,curved,fixed SS-TWR method,2,SS-TWR,3627,8.588,3.828
+27,curved,fixed DS-TWR method,3,DS-TWR,2016,19.918,3.718
+29,curved,fixed SS-TWR method,3,SS-TWR,3587,8.589,3.829
+31,curved,fixed SS-TWR method,4,SS-TWR,3506,8.583,3.823
+32,curved,fixed DS-TWR method,4,DS-TWR,1577,19.94,3.74
+34,curved,fixed SS-TWR method,5,SS-TWR,3502,8.587,3.827
+35,curved,fixed DS-TWR method,5,DS-TWR,1534,19.917,3.717
+36,sharply curved,fixed SS-TWR method,,SS-TWR,3755,8.585,3.825
+37,sharply curved,fixed DS-TWR method,,DS-TWR,1704,19.915,3.715

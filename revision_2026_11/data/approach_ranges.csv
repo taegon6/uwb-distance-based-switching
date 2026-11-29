@@ -1,0 +1,77 @@
+experiment,path,method,round,alignment_distance_range,update_rate_hz,lateral_rmse_cm,longitudinal_rmse_cm
+1,straight,fixed high-accuracy DS-TWR method,1,0.5 to 4.0 m,26.039,5.954,5.639
+1,straight,fixed high-accuracy DS-TWR method,1,4.0 to 10.5 m,26.155,15.242,8.812
+2,straight,fixed DS-TWR method,1,0.5 to 4.0 m,50.194,4.99,8.554
+2,straight,fixed DS-TWR method,1,4.0 to 10.5 m,50.063,13.634,15.243
+3,straight,fixed SS-TWR method,1,0.5 to 4.0 m,116.463,7.524,4.888
+3,straight,fixed SS-TWR method,1,4.0 to 10.5 m,116.191,14.1,7.268
+4,straight,proposed method,1,0.5 to 4.0 m,56.33,4.632,14.763
+4,straight,proposed method,1,4.0 to 10.5 m,116.255,14.765,21.105
+5,straight,fixed SS-TWR method,2,0.5 to 4.0 m,116.442,4.657,10.446
+5,straight,fixed SS-TWR method,2,4.0 to 10.5 m,116.271,14.977,17.043
+6,straight,fixed high-accuracy DS-TWR method,2,0.5 to 4.0 m,25.683,4.156,4.654
+6,straight,fixed high-accuracy DS-TWR method,2,4.0 to 10.5 m,26.231,17.544,8.435
+7,straight,fixed DS-TWR method,2,0.5 to 4.0 m,50.136,4.009,6.138
+7,straight,fixed DS-TWR method,2,4.0 to 10.5 m,50.305,15.187,13.577
+8,straight,proposed method,2,0.5 to 4.0 m,51.463,3.831,2.602
+8,straight,proposed method,2,4.0 to 10.5 m,116.212,14.317,8.278
+9,straight,fixed DS-TWR method,3,0.5 to 4.0 m,50.002,4.047,2.893
+9,straight,fixed DS-TWR method,3,4.0 to 10.5 m,50.163,13.316,6.712
+10,straight,proposed method,3,0.5 to 4.0 m,50.173,3.788,3.208
+10,straight,proposed method,3,4.0 to 10.5 m,116.098,13.79,7.113
+11,straight,fixed SS-TWR method,3,0.5 to 4.0 m,116.301,6.492,2.844
+11,straight,fixed SS-TWR method,3,4.0 to 10.5 m,116.193,15.299,5.608
+12,straight,fixed high-accuracy DS-TWR method,3,0.5 to 4.0 m,26.179,3.841,3.054
+12,straight,fixed high-accuracy DS-TWR method,3,4.0 to 10.5 m,26.317,17.156,10.057
+13,straight,fixed DS-TWR method,4,0.5 to 4.0 m,50.239,4.46,2.747
+13,straight,fixed DS-TWR method,4,4.0 to 10.5 m,50.209,13.203,5.477
+14,straight,proposed method,4,0.5 to 4.0 m,51.592,4.742,3.117
+14,straight,proposed method,4,4.0 to 10.5 m,116.204,14.385,10.435
+15,straight,fixed SS-TWR method,4,0.5 to 4.0 m,116.412,4.864,3.71
+15,straight,fixed SS-TWR method,4,4.0 to 10.5 m,116.146,13.966,8.49
+16,straight,fixed high-accuracy DS-TWR method,4,0.5 to 4.0 m,26.125,4.374,5.214
+16,straight,fixed high-accuracy DS-TWR method,4,4.0 to 10.5 m,26.304,15.614,11.794
+17,straight,fixed SS-TWR method,5,0.5 to 4.0 m,116.516,4.772,8.001
+17,straight,fixed SS-TWR method,5,4.0 to 10.5 m,116.081,14.601,5.866
+18,straight,fixed high-accuracy DS-TWR method,5,0.5 to 4.0 m,26.148,3.721,2.851
+18,straight,fixed high-accuracy DS-TWR method,5,4.0 to 10.5 m,26.251,13.711,6.114
+19,straight,fixed DS-TWR method,5,0.5 to 4.0 m,50.108,3.677,3.899
+19,straight,fixed DS-TWR method,5,4.0 to 10.5 m,50.057,12.185,9.526
+20,straight,proposed method,5,0.5 to 4.0 m,49.996,4.227,4.882
+20,straight,proposed method,5,4.0 to 10.5 m,116.152,13.165,5.899
+21,curved,fixed SS-TWR method,1,0.5 to 4.0 m,116.433,21.152,7.173
+21,curved,fixed SS-TWR method,1,4.0 to 10.5 m,116.544,31.672,20.547
+22,curved,proposed method,1,0.5 to 4.0 m,53.277,14.593,4.993
+22,curved,proposed method,1,4.0 to 10.5 m,116.134,37.084,19.185
+23,curved,fixed DS-TWR method,1,0.5 to 4.0 m,50.116,13.732,5.435
+23,curved,fixed DS-TWR method,1,4.0 to 10.5 m,50.002,38.955,8.833
+24,curved,fixed DS-TWR method,2,0.5 to 4.0 m,50.241,19.014,9.4
+24,curved,fixed DS-TWR method,2,4.0 to 10.5 m,49.151,31.144,38.335
+25,curved,fixed SS-TWR method,2,0.5 to 4.0 m,116.587,18.954,11.111
+25,curved,fixed SS-TWR method,2,4.0 to 10.5 m,116.005,28.96,38.283
+26,curved,proposed method,2,0.5 to 4.0 m,53.279,15.43,4.643
+26,curved,proposed method,2,4.0 to 10.5 m,116.567,27.908,15.533
+27,curved,fixed DS-TWR method,3,0.5 to 4.0 m,50.077,23.012,6.649
+27,curved,fixed DS-TWR method,3,4.0 to 10.5 m,49.749,33.683,22.041
+28,curved,proposed method,3,0.5 to 4.0 m,53.832,15.843,5.383
+28,curved,proposed method,3,4.0 to 10.5 m,116.042,20.595,13.971
+29,curved,fixed SS-TWR method,3,0.5 to 4.0 m,116.458,18.302,6.331
+29,curved,fixed SS-TWR method,3,4.0 to 10.5 m,116.476,31.644,13.387
+30,curved,proposed method,4,0.5 to 4.0 m,55.424,17.724,3.203
+30,curved,proposed method,4,4.0 to 10.5 m,116.576,33.082,13.434
+31,curved,fixed SS-TWR method,4,0.5 to 4.0 m,116.521,19.982,3.934
+31,curved,fixed SS-TWR method,4,4.0 to 10.5 m,116.672,24.479,10.083
+32,curved,fixed DS-TWR method,4,0.5 to 4.0 m,50.177,21.912,7.095
+32,curved,fixed DS-TWR method,4,4.0 to 10.5 m,50.002,31.871,16.295
+33,curved,proposed method,5,0.5 to 4.0 m,55.367,22.672,8.608
+33,curved,proposed method,5,4.0 to 10.5 m,116.823,22.545,16.874
+34,curved,fixed SS-TWR method,5,0.5 to 4.0 m,116.039,36.601,6.242
+34,curved,fixed SS-TWR method,5,4.0 to 10.5 m,116.608,42.04,25.54
+35,curved,fixed DS-TWR method,5,0.5 to 4.0 m,50.239,23.057,9.504
+35,curved,fixed DS-TWR method,5,4.0 to 10.5 m,50.002,34.289,23.659
+36,sharply curved,fixed SS-TWR method,,0.5 to 4.0 m,116.698,23.078,10.139
+36,sharply curved,fixed SS-TWR method,,4.0 to 10.5 m,115.718,31.355,18.847
+37,sharply curved,fixed DS-TWR method,,0.5 to 4.0 m,50.241,19.877,6.542
+37,sharply curved,fixed DS-TWR method,,4.0 to 10.5 m,50.627,30.927,9.342
+38,sharply curved,proposed method,,0.5 to 4.0 m,54.654,27.314,8.492
+38,sharply curved,proposed method,,4.0 to 10.5 m,116.445,35.951,18.413

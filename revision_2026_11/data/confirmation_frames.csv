@@ -1,0 +1,21 @@
+threshold,exit_threshold_larger_than_entry_threshold,confirmation_frames_entry,confirmation_frames_exit,vehicle_experiments,vehicle_experiments_with_additional_switches
+0.5 m,False,1,1,11,11
+0.5 m,False,3,3,11,4
+0.5 m,False,3,10,11,3
+0.5 m,False,5,10,11,3
+0.5 m,False,10,10,11,2
+0.5 m,True,1,1,11,8
+0.5 m,True,3,3,11,4
+0.5 m,True,3,10,11,1
+0.5 m,True,5,10,11,1
+0.5 m,True,10,10,11,0
+4.0 m,False,1,1,11,5
+4.0 m,False,3,3,11,0
+4.0 m,False,3,10,11,0
+4.0 m,False,5,10,11,0
+4.0 m,False,10,10,11,0
+4.0 m,True,1,1,11,0
+4.0 m,True,3,3,11,0
+4.0 m,True,3,10,11,0
+4.0 m,True,5,10,11,0
+4.0 m,True,10,10,11,0

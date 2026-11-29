@@ -1,0 +1,6 @@
+experiment,path,method,round,frames,median_computation_time_ms
+9,straight,fixed DS-TWR method,3,1195,0.104
+10,straight,proposed method,3,1368,0.097
+11,straight,fixed SS-TWR method,3,2763,0.114
+12,straight,fixed high-accuracy DS-TWR method,3,601,0.115
+28,curved,proposed method,3,2282,0.113

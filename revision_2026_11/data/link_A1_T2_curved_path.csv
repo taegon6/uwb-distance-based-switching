@@ -1,0 +1,16 @@
+experiment,path,method,round,frames_with_heading_30_to_45_deg,median_excess_ranging_error_A1_T2_cm
+21,curved,fixed SS-TWR method,1,307,19.43
+22,curved,proposed method,1,148,23.82
+23,curved,fixed DS-TWR method,1,64,22.45
+24,curved,fixed DS-TWR method,2,185,18.59
+25,curved,fixed SS-TWR method,2,316,23.79
+26,curved,proposed method,2,148,19.41
+27,curved,fixed DS-TWR method,3,112,21.62
+28,curved,proposed method,3,228,17.11
+29,curved,fixed SS-TWR method,3,213,24.78
+30,curved,proposed method,4,165,23.94
+31,curved,fixed SS-TWR method,4,159,19.88
+32,curved,fixed DS-TWR method,4,108,23.76
+33,curved,proposed method,5,179,24.79
+34,curved,fixed SS-TWR method,5,341,24.74
+35,curved,fixed DS-TWR method,5,92,21.74

@@ -1,0 +1,39 @@
+experiment,path,method,round,duration_s,valid_position_estimation_results,frames,lost_frames,lateral_rmse_10hz_cm
+1,straight,fixed high-accuracy DS-TWR method,1,8.733,228,228,0,11.917
+2,straight,fixed DS-TWR method,1,8.9,445,445,0,12.022
+3,straight,fixed SS-TWR method,1,12.666,1477,1477,0,10.929
+4,straight,proposed method,1,11.466,943,947,0,11.046
+5,straight,fixed SS-TWR method,2,12.833,1490,1490,0,10.913
+6,straight,fixed high-accuracy DS-TWR method,2,10.766,279,281,2,13.78
+7,straight,fixed DS-TWR method,2,11.566,579,579,0,12.561
+8,straight,proposed method,2,10.2,794,798,0,11.884
+9,straight,fixed DS-TWR method,3,11.0,553,553,0,10.412
+10,straight,proposed method,3,11.1,958,962,0,11.132
+11,straight,fixed SS-TWR method,3,11.433,1333,1333,0,11.52
+12,straight,fixed high-accuracy DS-TWR method,3,10.933,286,286,0,13.06
+13,straight,fixed DS-TWR method,4,13.699,690,690,0,10.477
+14,straight,proposed method,4,13.233,1048,1052,0,10.492
+15,straight,fixed SS-TWR method,4,13.599,1587,1587,0,11.126
+16,straight,fixed high-accuracy DS-TWR method,4,12.966,339,339,0,12.665
+17,straight,fixed SS-TWR method,5,13.633,1586,1586,0,11.418
+18,straight,fixed high-accuracy DS-TWR method,5,15.266,399,399,0,9.833
+19,straight,fixed DS-TWR method,5,12.3,616,616,0,8.602
+20,straight,proposed method,5,18.499,1530,1536,0,9.975
+21,curved,fixed SS-TWR method,1,7.333,855,855,0,24.271
+22,curved,proposed method,1,7.633,516,520,0,22.415
+23,curved,fixed DS-TWR method,1,8.066,402,402,0,23.129
+24,curved,fixed DS-TWR method,2,14.799,735,743,0,26.112
+25,curved,fixed SS-TWR method,2,11.9,1382,1383,0,23.542
+26,curved,proposed method,2,8.4,628,632,0,19.266
+27,curved,fixed DS-TWR method,3,8.866,351,361,0,28.313
+28,curved,proposed method,3,9.733,696,700,0,17.156
+29,curved,fixed SS-TWR method,3,9.033,1055,1055,0,22.826
+30,curved,proposed method,4,6.0,292,296,0,22.891
+31,curved,fixed SS-TWR method,4,6.366,744,744,0,21.612
+32,curved,fixed DS-TWR method,4,6.8,339,339,0,24.053
+33,curved,proposed method,5,8.233,567,571,0,22.279
+34,curved,fixed SS-TWR method,5,9.333,1083,1086,0,39.597
+35,curved,fixed DS-TWR method,5,6.633,332,332,0,24.985
+36,sharply curved,fixed SS-TWR method,,4.933,578,578,0,24.244
+37,sharply curved,fixed DS-TWR method,,8.033,405,405,0,21.877
+38,sharply curved,proposed method,,8.133,520,524,0,28.45

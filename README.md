@@ -13,4 +13,3 @@ The raw UWB logs and the camera videos are not included because of their size. T
 
 See `LICENSE`.
 
-

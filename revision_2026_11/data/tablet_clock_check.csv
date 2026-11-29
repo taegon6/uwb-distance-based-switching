@@ -1,0 +1,31 @@
+experiment,path,method,round,aligned_minus_displayed_time_s
+1,straight,fixed high-accuracy DS-TWR method,1,1.634
+2,straight,fixed DS-TWR method,1,0.0349
+3,straight,fixed SS-TWR method,1,0.0309
+4,straight,proposed method,1,-0.115
+5,straight,fixed SS-TWR method,2,-0.0473
+6,straight,fixed high-accuracy DS-TWR method,2,0.1034
+7,straight,fixed DS-TWR method,2,0.039
+8,straight,proposed method,2,0.0984
+9,straight,fixed DS-TWR method,3,0.1165
+10,straight,proposed method,3,0.1044
+11,straight,fixed SS-TWR method,3,0.0907
+12,straight,fixed high-accuracy DS-TWR method,3,0.0972
+13,straight,fixed DS-TWR method,4,0.0922
+14,straight,proposed method,4,0.037
+15,straight,fixed SS-TWR method,4,0.1137
+16,straight,fixed high-accuracy DS-TWR method,4,0.0669
+17,straight,fixed SS-TWR method,5,0.2257
+18,straight,fixed high-accuracy DS-TWR method,5,0.1521
+19,straight,fixed DS-TWR method,5,0.0631
+20,straight,proposed method,5,0.1797
+21,curved,fixed SS-TWR method,1,0.0437
+25,curved,fixed SS-TWR method,2,-0.0623
+28,curved,proposed method,3,0.106
+29,curved,fixed SS-TWR method,3,0.1994
+32,curved,fixed DS-TWR method,4,0.0277
+33,curved,proposed method,5,0.0204
+34,curved,fixed SS-TWR method,5,0.0523
+35,curved,fixed DS-TWR method,5,-0.0016
+36,sharply curved,fixed SS-TWR method,,-0.0259
+37,sharply curved,fixed DS-TWR method,,0.065

@@ -1,0 +1,65 @@
+experiment,path,method,round,condition,position_error_cm,heading_error_deg,coil_alignment_error_cm
+1,straight,fixed high-accuracy DS-TWR method,1,"baseline: DS-TWR, calibration, median over 3 s",1.3717811110891254,5.579288816985235,20.175898158798475
+4,straight,proposed method,1,"baseline: DS-TWR, calibration, median over 3 s",0.7480838071570206,1.94369270895362,6.750416108627951
+6,straight,fixed high-accuracy DS-TWR method,2,"baseline: DS-TWR, calibration, median over 3 s",2.741886032877658,1.4684391071042917,5.83041777494224
+8,straight,proposed method,2,"baseline: DS-TWR, calibration, median over 3 s",2.0732734064433984,2.762288357979536,9.368855699033062
+10,straight,proposed method,3,"baseline: DS-TWR, calibration, median over 3 s",3.5260001431786634,2.1926673731573505,5.92562534566785
+12,straight,fixed high-accuracy DS-TWR method,3,"baseline: DS-TWR, calibration, median over 3 s",6.925980946160047,2.7928676364401506,12.28612264394162
+14,straight,proposed method,4,"baseline: DS-TWR, calibration, median over 3 s",3.308628975021968,0.0795672124826669,3.0622795709083945
+16,straight,fixed high-accuracy DS-TWR method,4,"baseline: DS-TWR, calibration, median over 3 s",4.28747351653895,1.8773772055850877,5.832393161769001
+18,straight,fixed high-accuracy DS-TWR method,5,"baseline: DS-TWR, calibration, median over 3 s",0.5730570005211888,1.191766597874867,4.055537628597238
+20,straight,proposed method,5,"baseline: DS-TWR, calibration, median over 3 s",6.163934837486396,2.40396955610958,8.25212179839708
+22,curved,proposed method,1,"baseline: DS-TWR, calibration, median over 3 s",1.752685481414444,5.902951419123022,22.261201622132965
+26,curved,proposed method,2,"baseline: DS-TWR, calibration, median over 3 s",3.9542694758350656,1.6730240294281609,5.665963616005646
+28,curved,proposed method,3,"baseline: DS-TWR, calibration, median over 3 s",3.2174542669864103,6.498301011025336,23.19833782321675
+30,curved,proposed method,4,"baseline: DS-TWR, calibration, median over 3 s",1.229231330616528,0.1816142231588315,1.0095303746054682
+33,curved,proposed method,5,"baseline: DS-TWR, calibration, median over 3 s",4.141663454650816,0.778321237348587,4.032525258371349
+38,sharply curved,proposed method,,"baseline: DS-TWR, calibration, median over 3 s",5.678202983894591,0.8518384796412191,2.732220680360612
+1,straight,fixed high-accuracy DS-TWR method,1,high-accuracy DS-TWR,1.3961850706605794,5.389891136983804,19.29189422206501
+4,straight,proposed method,1,high-accuracy DS-TWR,0.9242131592296794,1.9989031608771284,7.627402127284196
+6,straight,fixed high-accuracy DS-TWR method,2,high-accuracy DS-TWR,2.3553663126367965,2.3090793664646108,8.418453493197061
+8,straight,proposed method,2,high-accuracy DS-TWR,1.5908138723983654,2.603326912430413,8.583502349214358
+10,straight,proposed method,3,high-accuracy DS-TWR,2.515972401438563,2.233622204442834,6.593953396381952
+12,straight,fixed high-accuracy DS-TWR method,3,high-accuracy DS-TWR,6.019786849493033,3.1259367192300767,13.335554177295649
+14,straight,proposed method,4,high-accuracy DS-TWR,4.046998062445937,0.2564068907655447,3.417072389542421
+16,straight,fixed high-accuracy DS-TWR method,4,high-accuracy DS-TWR,4.357400211766013,2.8040758234432115,8.71758698367052
+18,straight,fixed high-accuracy DS-TWR method,5,high-accuracy DS-TWR,0.7719949047118629,0.5462400745101469,1.361270196690595
+20,straight,proposed method,5,high-accuracy DS-TWR,6.768835889946345,1.6035695694157843,6.452766105985769
+22,curved,proposed method,1,high-accuracy DS-TWR,1.170377127511942,4.311455874650887,16.243611541221547
+26,curved,proposed method,2,high-accuracy DS-TWR,3.5501562592089018,0.7054042133508214,2.779114978568681
+28,curved,proposed method,3,high-accuracy DS-TWR,3.377719012574329,4.595655214470716,15.923101854802873
+30,curved,proposed method,4,high-accuracy DS-TWR,2.348605447204036,0.0160723964379778,2.403804975355548
+33,curved,proposed method,5,high-accuracy DS-TWR,3.154208763763932,1.2153040954032694,7.250283761602954
+38,sharply curved,proposed method,,high-accuracy DS-TWR,5.467930860015997,0.0290209234444445,5.578303101596632
+1,straight,fixed high-accuracy DS-TWR method,1,no calibration,8.562887497882901,0.3129844562722416,8.146890342073746
+4,straight,proposed method,1,no calibration,8.322949516669546,5.616811125358309,17.664979031007984
+6,straight,fixed high-accuracy DS-TWR method,2,no calibration,6.558439100320358,3.30249849019172,10.212543480932442
+8,straight,proposed method,2,no calibration,8.059091529178414,6.880333504661411,22.28262002754037
+10,straight,proposed method,3,no calibration,6.203660252633086,2.920136875126841,11.29745307267588
+12,straight,fixed high-accuracy DS-TWR method,3,no calibration,3.7627545682278103,2.55943397592978,6.656677823365917
+14,straight,proposed method,4,no calibration,10.84015725628991,4.400124477376845,13.410494677511185
+16,straight,fixed high-accuracy DS-TWR method,4,no calibration,11.852681120371765,5.945945760767335,18.70165656438323
+18,straight,fixed high-accuracy DS-TWR method,5,no calibration,8.424493274325561,4.128446808488983,13.8898933533955
+20,straight,proposed method,5,no calibration,13.612338904721907,6.213004188405088,19.931292049496808
+22,curved,proposed method,1,no calibration,9.978469236984342,0.3576837341792167,10.647030015860622
+26,curved,proposed method,2,no calibration,4.39463668885931,3.1420362805752555,10.272138607089996
+28,curved,proposed method,3,no calibration,9.686958969482408,1.127529359718675,11.871590447613611
+30,curved,proposed method,4,no calibration,8.538139894437787,5.508585170505997,18.00580651381656
+33,curved,proposed method,5,no calibration,4.412223877221804,3.676514217097314,12.033376921823288
+38,sharply curved,proposed method,,no calibration,5.286522276445979,4.148268382850051,17.264376077566784
+1,straight,fixed high-accuracy DS-TWR method,1,single frame,1.5701120565695634,4.452195577230291,15.588086447296142
+4,straight,proposed method,1,single frame,0.9896093596725432,1.8236525584718808,6.515043489082793
+6,straight,fixed high-accuracy DS-TWR method,2,single frame,3.507235131713883,3.4189361550836668,12.201106604331615
+8,straight,proposed method,2,single frame,1.1115137255175016,3.3081192768553978,13.65410311474243
+10,straight,proposed method,3,single frame,1.3619565069547974,1.869114829612128,6.831096595524852
+12,straight,fixed high-accuracy DS-TWR method,3,single frame,7.793007895483668,4.5919217909053,18.66664600640201
+14,straight,proposed method,4,single frame,2.0387704991316906,0.2249713084348882,2.805547354354028
+16,straight,fixed high-accuracy DS-TWR method,4,single frame,2.2911095878121093,4.609403148012666,15.949306529784026
+18,straight,fixed high-accuracy DS-TWR method,5,single frame,2.231022922816455,2.5345422981211687,8.441727341633626
+20,straight,proposed method,5,single frame,4.889030571922551,3.888342861812684,12.881054785176795
+22,curved,proposed method,1,single frame,1.074196857145624,10.916002996968633,40.79684688449527
+26,curved,proposed method,2,single frame,5.421309016248546,0.2298675391857668,6.078465065036233
+28,curved,proposed method,3,single frame,3.252565291351492,15.946270596042764,58.21069165406213
+30,curved,proposed method,4,single frame,3.214905591075156,2.481754394240564,6.333894800226468
+33,curved,proposed method,5,single frame,5.005115480200295,1.2850095686260974,7.466891538368343
+38,sharply curved,proposed method,,single frame,7.606721390054422,0.0291154452231232,7.504884560522532

@@ -1,0 +1,39 @@
+experiment,path,method,round,median_delay_acquisition_to_position_estimation_ms,median_interval_between_data_batches_ms
+1,straight,fixed high-accuracy DS-TWR method,1,54.46,79.45
+2,straight,fixed DS-TWR method,1,47.42,79.97
+3,straight,fixed SS-TWR method,1,44.71,79.91
+4,straight,proposed method,1,45.79,79.5
+5,straight,fixed SS-TWR method,2,45.78,79.69
+6,straight,fixed high-accuracy DS-TWR method,2,54.07,79.42
+7,straight,fixed DS-TWR method,2,53.21,79.23
+8,straight,proposed method,2,45.83,79.4
+9,straight,fixed DS-TWR method,3,46.97,79.53
+10,straight,proposed method,3,46.88,79.27
+11,straight,fixed SS-TWR method,3,44.61,79.47
+12,straight,fixed high-accuracy DS-TWR method,3,61.85,78.6
+13,straight,fixed DS-TWR method,4,47.27,79.42
+14,straight,proposed method,4,46.36,79.47
+15,straight,fixed SS-TWR method,4,44.88,79.77
+16,straight,fixed high-accuracy DS-TWR method,4,59.09,78.99
+17,straight,fixed SS-TWR method,5,48.95,77.17
+18,straight,fixed high-accuracy DS-TWR method,5,62.92,48.92
+19,straight,fixed DS-TWR method,5,44.55,79.85
+20,straight,proposed method,5,47.01,79.73
+21,curved,fixed SS-TWR method,1,51.84,77.08
+22,curved,proposed method,1,52.94,79.09
+23,curved,fixed DS-TWR method,1,47.07,79.47
+24,curved,fixed DS-TWR method,2,47.02,79.47
+25,curved,fixed SS-TWR method,2,44.53,79.57
+26,curved,proposed method,2,45.99,79.5
+27,curved,fixed DS-TWR method,3,47.84,79.6
+28,curved,proposed method,3,46.96,79.34
+29,curved,fixed SS-TWR method,3,46.57,78.99
+30,curved,proposed method,4,47.38,79.38
+31,curved,fixed SS-TWR method,4,44.79,79.93
+32,curved,fixed DS-TWR method,4,51.25,79.42
+33,curved,proposed method,5,44.34,79.4
+34,curved,fixed SS-TWR method,5,49.89,77.71
+35,curved,fixed DS-TWR method,5,46.98,79.53
+36,sharply curved,fixed SS-TWR method,,44.97,79.93
+37,sharply curved,fixed DS-TWR method,,54.22,78.23
+38,sharply curved,proposed method,,60.2,76.55
